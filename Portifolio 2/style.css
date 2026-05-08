@@ -1,0 +1,151 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.navbar{
+    background-color: gray;
+    border-radius: 0.2rem;
+    height: 80px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+    
+}
+.navbar-list{
+    list-style: none;
+}
+.mport{
+    padding-left: 20px;
+}
+
+.navbar-item{
+    display: inline-block;
+    height: 50px;
+    line-height: 40px;
+    width: 8rem;
+    text-align: center;
+     transition: 0s;
+     padding-right: 50px;
+}
+.navbar-link{
+    text-decoration: none;
+    color: rgb(247, 248, 248);
+    display: block;
+}
+.navbar-item:hover{
+    background-color: rgb(113, 110, 107);
+    transition: .0s;
+    border-radius: 1rem;
+    height: 38px;
+}
+.container{
+    padding: 6rem 2rem;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100v;
+    background-color: antiquewhite;
+}
+.img1{
+    width: 400px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+.footer{
+    background-color: gray;
+    color: aliceblue;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.copyright{
+    font-size: 15px;
+}
+.about1{
+    padding: 6rem 2rem;
+    background-color: antiquewhite;
+    min-height: 25vh;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+.cards{
+    padding: 6rem 2rem;
+    background-color: antiquewhite;
+    text-align: center;
+}
+.card{
+    width: 250px;
+    background-color: white;
+    margin: 25px ;
+    display: inline-block;
+    text-align: left;
+    transition: .2s;
+    border-radius: 25px;
+    border: 10px antiquewhite solid;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.card:hover{
+    transform: scale(1.2);
+}
+.card_text{
+    padding: 40px;
+}
+.card_img{
+    width: 100%;
+    background-position: right;
+    height: 200px;
+    border-radius: 15px;
+}
+.Project{
+    background-color: antiquewhite;
+    border-radius: 1rem;
+}
+.mproj{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 45px;
+    background-color: antiquewhite;
+}
+.contact1{
+    padding: 6rem 2rem;
+    min-height: 25vh;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.form1{
+    background-color: azure;
+    height: 280px;
+    width: 300px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+}
+input[class="name1"]{
+
+    width: 250px;
+    height: 35px;
+}
+input[type="email"]{
+     width: 250px;
+    height: 35px;
+}
+.massage{
+    width: 250px;
+    height: 46px;
+}
+input[type="submit"]{
+    width: 250px;
+    height: 35px;
+    background-color: aqua;
+    font-size: large;
+    transition: 500ms;
+}
+#send:hover{
+    background-color:rgb(101, 217, 217) ;
+}
